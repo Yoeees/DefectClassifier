@@ -1,0 +1,6 @@
+path: ./dataset       
+train: images/train
+val: images/val
+
+nc: 16                 
+names: ['full_black', 'full_sour', 'dried_cherry', 'fungus_damage', 'severe_insect_damage','foreign_matter','partial_black','partial_sour','hull','parchment','slight_insect_damage','floater','Unripe','Withered', 'shell','broken']
